@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+<title>1-savol javobi</title>
+</head>
+
+ <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 36px;
+        }
+
+        p {
+            color: #333333;
+            font-size: 18px;
+        }
+
+        .qalin {
+            font-weight: bold;
+            color: red;
+        }
+    </style>
+
+<h1>Darsimiz 2-rejasining javobi</h1>
+<p>   <span class="qalin"></span>  </p>
+
+
+<img src="images/93172.jpg" alt="93172" width="600">
+<img src="images/93172,1.jpg" alt="93172,1" width="600">
+<img src="images/.jpg" alt="" width="600">
+
+
+
+</body>
+</html>
+

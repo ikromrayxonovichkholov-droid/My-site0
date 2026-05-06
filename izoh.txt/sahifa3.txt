@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+<title>1-savol javobi</title>
+</head>
+
+ <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 36px;
+        }
+
+        p {
+            color: #333333;
+            font-size: 18px;
+        }
+
+        .qalin {
+            font-weight: bold;
+            color: red;
+        }
+    </style>
+
+<h1>Darsimiz 3-rejasining javobi</h1>
+<p> Word matn muharririda grammatik xatolar: <span class="qalin"></span>  ichidan<span class="qalin"></span>  <span class="qalin">i</span>  </p>
+
+
+<img src="images/93173.jpg" alt="93173" width="600">
+
+</body>
+</html>
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Parol bilan kirish</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  position: relative;
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #ccc;
+  border-top: 3px solid black;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+@keyframes spin {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Parolni kiriting</h2>
+
+<input type="password" id="password" placeholder="Parol">
+<br>
+
+<button id="btn">
+  <span id="text">Kirish</span>
+  <div id="spinner" class="spinner"></div>
+</button>
+
+<div id="error"></div>
+
+<script>
+const btn = document.getElementById("btn");
+const spinner = document.getElementById("spinner");
+const text = document.getElementById("text");
+const error = document.getElementById("error");
+
+btn.onclick = function() {
+  const password = document.getElementById("password").value;
+
+  if (password === "1234") { // <-- Parol shu yerda
+    error.innerText = "";
+
+    text.style.display = "none";
+    spinner.style.display = "block";
+    btn.disabled = true;
+
+    setTimeout(function() {
+      window.location.href = "index.html";
+    }, 2000);
+
+  } else {
+    error.innerText = "❌ Noto‘g‘ri parol!";
+  }
+};
+</script>
+
+</body>
+</html>

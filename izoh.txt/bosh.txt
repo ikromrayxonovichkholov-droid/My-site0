@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Bosh sahifa</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+
+        h4 {
+            color: darkblue;
+            font-size: 36px;
+        }
+
+        p {
+            color: #333333;
+            font-size: 18px;
+        }.qalin {
+            font-weight: bold;
+            color: red;
+
+        
+        }             
+            ol {
+            color: darkblue;
+            font-size: 18px;
+
+          
+    </style>
+</head>
+
+    <!-- QIZIL CHIZIQ -->
+    <div class="divider"></div>
+
+    <!-- ASOSIY MATN -->
+    <div class="content">
+        <p>05.05.2026-yil. 4-chorak.</p>
+
+        <h4>11-mavzu:Maʼlumotlarni  taqdim  etish</h4>
+
+        <p><b>269-277
+-sahifalar</b></p>
+<p> <span class="qalin">DARSNING REJASI:</span> </p>
+
+    
+        <ol>
+            <li>Kitobingizni 270-sahifadagi "20.32 va 20.33-rasmlarni kuzating bir -biridan farqlanishini o`rganing,tushunganingizni qisqacha mazmunini daftaringizga yozing. </li>
+            <li>Kitobingizni 271-277-sahifalaridagi  mavzularni o`qing,tushunganingizni qisqacha mazmunini daftaringizga yozing.
+              
+            <li><span class="qalin">UYGA VAZIFA:</span> Kitobingizni 277-sahifasidagi   "XULOsA"ni o`qib o`rganing hamda  daftaringizga yozing. </li>
+            
+
+</ol>
+    </div>
+
+</div>
+
+</body>
+</html>
+
